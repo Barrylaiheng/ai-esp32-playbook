@@ -168,7 +168,9 @@ Full walkthroughs (Chinese): [`docs/01-build-hang-postmortem.md`](docs/01-build-
 [`docs/09-list-view-recycling-scope.md`](docs/09-list-view-recycling-scope.md) ·
 [`docs/10-perf-attribution-discipline.md`](docs/10-perf-attribution-discipline.md) ·
 [`docs/11-hardware-jpeg-budget-eoi.md`](docs/11-hardware-jpeg-budget-eoi.md) ·
-[`docs/12-regression-assertion-selfproof.md`](docs/12-regression-assertion-selfproof.md).
+[`docs/12-regression-assertion-selfproof.md`](docs/12-regression-assertion-selfproof.md) ·
+[`docs/13-ai-added-constraints-drift.md`](docs/13-ai-added-constraints-drift.md) ·
+[`docs/14-doc-authority-and-gates.md`](docs/14-doc-authority-and-gates.md).
 
 ## Known limitations
 

@@ -170,7 +170,8 @@ Full walkthroughs (Chinese): [`docs/01-build-hang-postmortem.md`](docs/01-build-
 [`docs/11-hardware-jpeg-budget-eoi.md`](docs/11-hardware-jpeg-budget-eoi.md) ·
 [`docs/12-regression-assertion-selfproof.md`](docs/12-regression-assertion-selfproof.md) ·
 [`docs/13-ai-added-constraints-drift.md`](docs/13-ai-added-constraints-drift.md) ·
-[`docs/14-doc-authority-and-gates.md`](docs/14-doc-authority-and-gates.md).
+[`docs/14-doc-authority-and-gates.md`](docs/14-doc-authority-and-gates.md) ·
+[`docs/15-git-repo-bloat-stash.md`](docs/15-git-repo-bloat-stash.md).
 
 ## Known limitations
 

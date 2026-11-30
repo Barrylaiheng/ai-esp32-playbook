@@ -174,7 +174,8 @@
 │   ├── 11-hardware-jpeg-budget-eoi.md  ← 硬件 JPEG：DMA 描述符预算与帧长不可信
 │   ├── 12-regression-assertion-selfproof.md ← 回归断言自证：断言本身也会骗人
 │   ├── 13-ai-added-constraints-drift.md ← AI 把工程判断升级成「用户拍板」：自我引用放大
-│   └── 14-doc-authority-and-gates.md  ← 文档比代码旧：权威分层 + 单一真源 + 机器门禁
+│   ├── 14-doc-authority-and-gates.md  ← 文档比代码旧：权威分层 + 单一真源 + 机器门禁
+│   └── 15-git-repo-bloat-stash.md      ← 仓库突然胖了：真凶通常不是历史，是 stash
 ├── templates/
 │   ├── AGENTS.md                      ← 直接放到你工程根目录的 Agent 契约模板
 │   ├── daemon/                        ← 构建守护进程（含字体守卫 ensure_fonts.py）
@@ -787,6 +788,7 @@ flowchart LR
 - [ ] **权威分层**：代码/真机 > 真源 > 纪律 > 方案（新覆盖旧）> 快照（无权威）> 日志（只做考古）。
 - [ ] **门禁必须能失败**：注入一个错数字 → 必须 `EXIT=1`；还原 → `EXIT=0`。恒为真的门禁比没有门禁更糟。
 - [ ] **历史快照加机器可读标记后豁免**（`<!-- STATUS: SUPERSEDED-BY-PRD -->`），既不让错结论悄悄传播，也不让门禁淹没在告警里。
+- [ ] **仓库/备份体积异常时先找「谁在钉住它」**：`verify-pack` 找最大对象 → `rev-list --all` 判断是否可达 → 沿 reflog 根遍历 → 查 `stash@{n}^3`。`gc --prune=now` 跑完体积不降 = 被 reflog/stash 钉住，别动 history rewrite（详见 docs/15）。
 
 ---
 

@@ -15,8 +15,8 @@
 
 > **What this method produced:** [`folo-ai-passport-voice-agent`](https://github.com/Barrylaiheng/folo-ai-passport-voice-agent)
 > is an open-source project built on the discipline in section 6 and the Windows child-process rules
-> above (compare its `AGENTS.md`). The ESP32-S3 product firmware itself (`dada-launcher`) is not
-> open source — every screenshot and log in this repo comes from it.
+> above (compare its `AGENTS.md`). A second, real ESP32-S3 firmware is not open source — every
+> screenshot and log in this repo comes from it and has been sanitized.
 
 > ⚠️ **The Chinese README is the source of truth.** This English page is a condensed version:
 > conclusions, checklist and templates only. For the full narrative, evidence and the 10 disproved

@@ -51,7 +51,7 @@
 | 工具链 | `xtensa-esp-elf` **15.2.0_20251204**（v6.0.1 钉死版本） |
 | 构建系统 | CMake 4.0.3 + Ninja 1.12.1 |
 | Python | IDF 官方 env（3.13） |
-| 工程 | `<PROJECT>` = `C:\Users\Administrator\Desktop\ESP32\dada-launcher` |
+| 工程 | `<PROJECT>` = 本地工程根目录（路径已脱敏） |
 | AI 助手 | WorkBuddy（经 Bash / MCP 工具驱动构建） |
 | 安全软件 | 火绒（Huorong）——**事后证明完全无关** |
 
@@ -260,7 +260,7 @@ LOG    : [1866/1866] 全量构建完成
 进程   : 全程零 Suspended
 
 产物：
-  build/dada-launcher.bin                 825,264 B   （分区空闲 80%）
+  build/<app>.bin                         825,264 B   （分区空闲 80%）
   build/bootloader/bootloader.bin          21,056 B
   build/partition_table/partition-table.bin 3,072 B
 ```

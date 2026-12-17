@@ -11,7 +11,6 @@
 ![Target](https://img.shields.io/badge/target-ESP32--S3-green)
 ![Host](https://img.shields.io/badge/host-Windows%2010-0078D4)
 ![Docs](https://img.shields.io/badge/docs-MIT-lightgrey)
-[![docs-check](https://github.com/Barrylaiheng/ai-esp32-playbook/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Barrylaiheng/ai-esp32-playbook/actions/workflows/docs-check.yml)
 
 > **What this method produced:** [`folo-ai-passport-voice-agent`](https://github.com/Barrylaiheng/folo-ai-passport-voice-agent)
 > is an open-source project built on the discipline in section 6 and the Windows child-process rules
@@ -84,6 +83,8 @@ always pass `CREATE_NO_WINDOW` **and** redirect stdin/stdout/stderr.
 14. **List/grid recycling: bind an item's identity to the viewport coordinate, never to the data index.** Bind it wrong and the symptom is not "a bit slow" — it's **the whole screen blanking on every row crossed** (see [`docs/09`](docs/09-list-view-recycling-scope.md)).
 15. **A memory budget is counted in the driver's accounting unit, not in bytes; under DMA, `buf_len` is the allocated length, not the content length.** In this project PSRAM had 7MB free yet allocation failed (blocked by DMA descriptors in internal RAM), and a 4107 B frame was reported as 7168 B so the driver's EOI probe could never find the marker (see [`docs/11`](docs/11-hardware-jpeg-budget-eoi.md)).
 16. **An assertion that is always true is no assertion — verify it backwards: disable the feature and the assertion must fail.** Behavioral bugs can't be caught by result-state screenshots alone ("torn down and rebuilt" looks identical to "never touched"); make the code leave a countable trace of the process (see [`docs/12`](docs/12-regression-assertion-selfproof.md)).
+17. **What most needs auditing about AI is not its code — it's the constraints it hands you.** A casual "I can't do this" gets hardened hop by hop into "this is a compliance red line." Every "don't do X" must cite which sentence the user said or which decision they made; if you can't, write "deferred" instead (see [`docs/13`](docs/13-ai-added-constraints-drift.md)).
+18. **Documentation is a liability, not an asset — unless it knows how stale it is, who owns it, and who will shout when it's wrong.** Copy one conclusion into two places and it self-contradicts within 40 minutes; an audit report is a snapshot by nature and must never be cited as the current state (see [`docs/14`](docs/14-doc-authority-and-gates.md)).
 
 ## Reusable checklist
 

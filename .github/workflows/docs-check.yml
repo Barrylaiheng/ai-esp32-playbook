@@ -17,12 +17,7 @@ jobs:
       - name: Check relative links in Markdown
         run: python tools/check_links.py
       - name: Check .cmd templates are ASCII-only
-        run: |
-          # zh-CN Windows parses .cmd as GBK; non-ASCII bytes become commands.
-          find templates -name '*.cmd' -o -name '*.vbs' | while read -r f; do
-            if LC_ALL=C grep -q '[^ -~]' "$f"; then
-              echo "::error file=$f::non-ASCII bytes in script (must be ASCII-only)"
-              exit 1
-            fi
-          done
-          echo "OK: all templates are ASCII-only"
+        # zh-CN Windows parses .cmd as GBK; non-ASCII bytes become commands.
+        # Check bytes >= 0x80 only: CR (0x0D) from eol=crlf checkout is ASCII
+        # and must NOT count, or the gate false-alarms on every .cmd/vbs.
+        run: python tools/check_ascii_templates.py

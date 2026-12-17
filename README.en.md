@@ -189,3 +189,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 MIT — text and templates. Attribution appreciated, not required.
+
+## Support & feedback
+
+If this pitfall log saved you a detour, a ⭐ on the repo is what keeps me writing.
+
+Buying me a coffee is welcome too (WeChat QR, any amount):
+
+<img src="image/reward.png" width="200">
+
+Found a pitfall I missed, or hit the same wall following this guide? Open an issue — this checklist should keep growing.
